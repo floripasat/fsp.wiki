@@ -1,6 +1,6 @@
 # FloripaSat Protocol Wiki
 
-This protocol was developed with the purpose of standardize the communication between the FloripaSat's modules (EPS, OBDH and TT&C). This protocol do not specify the physical layer, so it can be used, for instance, over SPI, I²C or UART.
+This protocol was developed with the purpose of standardizing the communication between the FloripaSat's modules (EPS, OBDH and TT&C). This protocol does not specify the physical layer, so it can be used, for instance, over SPI, I²C or UART.
 
 ## Packet fields
 
