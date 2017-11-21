@@ -52,7 +52,7 @@ The table below shows the current possible commands:
 
 ## CRC
 
-In way to grants the correctness of the transmitted data, a Cyclic Redundancy Check is made. The standard used is CRC-16-CCITT. All the FSP's packet fields, except the SOD, are used to generate the CRC value.
+In way to grant the correctness of the transmitted data, a Cyclic Redundancy Check is made. The standard used is CRC-16-CCITT. All the FSP's packet fields, except the SOD, are used to generate the CRC value.
 
 ## References
 
