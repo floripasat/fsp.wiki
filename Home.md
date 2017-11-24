@@ -1,5 +1,3 @@
-# FloripaSat Protocol Wiki
-
 This protocol was developed with the purpose of standardizing the communication between the FloripaSat's modules (EPS, OBDH and TT&C). This protocol does not specify the physical layer, so it can be used, for instance, over SPI, I²C or UART.
 
 ## Packet fields
@@ -52,7 +50,11 @@ The table below shows the current possible commands:
 
 ## CRC
 
-In way to grant the correctness of the transmitted data, a Cyclic Redundancy Check is made. The standard used is CRC-16-CCITT. All the FSP's packet fields, except the SOD, are used to generate the CRC value.
+In way to grant the correctness of the transmitted data, a Cyclic Redundancy Check is made. The standard used is CRC-16-CCITT (initial value = 0 and polynomial = 0x1021). All the FSP's packet fields, except the SOD, are used to generate the CRC value.
+
+## Usage example
+
+There is an usage example code available [here](https://github.com/floripasat/fsp/tree/master/example).
 
 ## References
 
